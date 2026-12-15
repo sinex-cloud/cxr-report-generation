@@ -1,0 +1,51 @@
+{
+ "language": {
+  "BLEU-1": 0.3726,
+  "BLEU-2": 0.2245,
+  "BLEU-3": 0.1455,
+  "BLEU-4": 0.0998,
+  "ROUGE-L": 0.3032,
+  "CIDEr": 0.1639
+ },
+ "clinical": {
+  "micro_precision": 0.2145,
+  "micro_recall": 0.1988,
+  "micro_f1": 0.2064,
+  "macro_precision": 0.1069,
+  "macro_recall": 0.097,
+  "macro_f1": 0.1004,
+  "per_label": {
+   "normal": 0.4331,
+   "lung": 0.1782,
+   "opacity": 0.1503,
+   "cardiomegaly": 0.1967,
+   "pulmonary atelectasis": 0.0968,
+   "calcinosis": 0.0396,
+   "calcified granuloma": 0.0808,
+   "thoracic vertebrae": 0.0976,
+   "cicatrix": 0.0597,
+   "aorta": 0.0635,
+   "spine": 0.0588,
+   "markings": 0.1053,
+   "diaphragm": 0.0,
+   "pleural effusion": 0.0,
+   "density": 0.0455,
+   "deformity": 0.0
+  },
+  "labeler_vs_expert_tags": {
+   "micro_precision": 0.8473,
+   "micro_recall": 0.8829,
+   "micro_f1": 0.8647,
+   "macro_precision": 0.8114,
+   "macro_recall": 0.8379,
+   "macro_f1": 0.8221
+  }
+ },
+ "avg_words_generated": 40.315926892950394,
+ "avg_words_reference": 43.137075718015666,
+ "distinct_reports": 516,
+ "run": "baseline_retrieval_pixels",
+ "split": "test",
+ "labeler": "learned",
+ "reference": "full"
+}

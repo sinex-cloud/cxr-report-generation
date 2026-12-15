@@ -1,0 +1,71 @@
+seed: 42
+data:
+  dir: ../data
+  batch_size: 32
+  num_workers: 6
+vit:
+  patch: 16
+  dim: 384
+  depth: 6
+  heads: 6
+  mlp_ratio: 4.0
+  dropout: 0.1
+decoder:
+  depth: 3
+  heads: 6
+  mlp_ratio: 4.0
+  dropout: 0.1
+model:
+  aux_head: true
+  cond_token: true
+  fused_attention: false
+cnn_lstm:
+  widths:
+  - 32
+  - 64
+  - 128
+  - 256
+  blocks:
+  - 2
+  - 2
+  - 2
+  - 2
+  dim: 256
+  embed_dim: 256
+  hidden: 512
+  attn_dim: 256
+  dropout: 0.3
+  aux_head: false
+train:
+  epochs: 40
+  lr: 0.0003
+  weight_decay: 0.05
+  warmup_epochs: 2
+  grad_clip: 1.0
+  label_smoothing: 0.1
+  lambda_cls: 0.5
+  aux_loss: bce
+  pos_weight_cap: 10.0
+  focal_gamma: 2.0
+  amp: true
+  patience: 10
+  eval_every: 5
+mae:
+  epochs: 100
+  batch_size: 64
+  lr: 0.0005
+  weight_decay: 0.05
+  warmup_epochs: 5
+  mask_ratio: 0.75
+  decoder_dim: 192
+  decoder_depth: 2
+  decoder_heads: 4
+decode:
+  beam: 3
+  length_penalty: 0.8
+  no_repeat_ngram: 4
+  repetition_penalty: 1.0
+eval:
+  labeler: learned
+paths:
+  runs: runs

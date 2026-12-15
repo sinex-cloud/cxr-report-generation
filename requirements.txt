@@ -1,0 +1,18 @@
+# Pinned to the versions recorded in Deliverable 2 where available.
+# On Colab/Kaggle torch & torchvision are preinstalled: do NOT reinstall them there.
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+pillow==11.3.0
+datasets==4.8.5          # only needed to re-run notebook 01 (data preparation)
+matplotlib>=3.8
+pyyaml>=6.0
+tqdm>=4.66
+gradio>=4.40             # demo only
+tabulate>=0.9            # markdown tables in src/compare.py
+pytest>=8.0              # optional: tests
+nbformat>=5.10            # only to re-execute notebook 02
+nbconvert>=7.16           # only to re-execute notebook 02
+ipykernel>=6.29           # only to re-execute notebook 02

@@ -1,0 +1,142 @@
+{
+  "n_reports": 766,
+  "distinct_generated_share": 0.016,
+  "share_equal_to_top5_train_reports": 0.405,
+  "share_empty": 0.0,
+  "mean_len_generated": 37.0,
+  "mean_len_reference": 43.1,
+  "share_reports_with_hallucinated_finding": 0.013,
+  "share_reports_with_missed_finding": 0.517,
+  "per_tag": {
+    "normal": {
+      "train_prevalence": 0.3540000021457672,
+      "support": 271,
+      "hallucinated(FP)": 485,
+      "missed(FN)": 4,
+      "precision": 0.355,
+      "recall": 0.985
+    },
+    "lung": {
+      "train_prevalence": 0.14300000667572021,
+      "support": 107,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 105,
+      "precision": 1.0,
+      "recall": 0.019
+    },
+    "opacity": {
+      "train_prevalence": 0.11299999803304672,
+      "support": 89,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 89,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "cardiomegaly": {
+      "train_prevalence": 0.08699999749660492,
+      "support": 77,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 77,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "pulmonary atelectasis": {
+      "train_prevalence": 0.08299999684095383,
+      "support": 56,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 56,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "calcinosis": {
+      "train_prevalence": 0.07500000298023224,
+      "support": 60,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 60,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "calcified granuloma": {
+      "train_prevalence": 0.07100000232458115,
+      "support": 48,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 48,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "thoracic vertebrae": {
+      "train_prevalence": 0.06499999761581421,
+      "support": 54,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 54,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "cicatrix": {
+      "train_prevalence": 0.04699999839067459,
+      "support": 40,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 40,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "aorta": {
+      "train_prevalence": 0.0430000014603138,
+      "support": 33,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 33,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "spine": {
+      "train_prevalence": 0.041999999433755875,
+      "support": 38,
+      "hallucinated(FP)": 10,
+      "missed(FN)": 36,
+      "precision": 0.167,
+      "recall": 0.053
+    },
+    "markings": {
+      "train_prevalence": 0.03999999910593033,
+      "support": 35,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 35,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "diaphragm": {
+      "train_prevalence": 0.04100000113248825,
+      "support": 21,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 21,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "pleural effusion": {
+      "train_prevalence": 0.03700000047683716,
+      "support": 30,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 30,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "density": {
+      "train_prevalence": 0.032999999821186066,
+      "support": 20,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 20,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "deformity": {
+      "train_prevalence": 0.03099999949336052,
+      "support": 20,
+      "hallucinated(FP)": 0,
+      "missed(FN)": 20,
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  },
+  "rare_tags_mean_recall": 0.007,
+  "note": "generated_tags come from the clinical labeler applied to generated text, expert_tags are the NLM annotations; labeler errors inflate FP/FN slightly (see labeler_vs_expert_tags in results json)."
+}

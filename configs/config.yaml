@@ -1,0 +1,73 @@
+# Single source of truth for every experiment. Override from the CLI with
+#   --set train.lr=1e-4 --set model.aux_head=false
+seed: 42
+
+data:
+  dir: ../data               # folder written by notebook 01 (images_256.npy, tokens.npy, ...)
+  batch_size: 32
+  num_workers: 6
+
+# ---- core model: ViT encoder + Transformer decoder (trained from scratch) ----
+vit:
+  patch: 16
+  dim: 384
+  depth: 6
+  heads: 6
+  mlp_ratio: 4.0
+  dropout: 0.1
+decoder:
+  depth: 3                    # decoder width = vit.dim (cross-attention needs matching dims)
+  heads: 6
+  mlp_ratio: 4.0
+  dropout: 0.1
+model:
+  aux_head: true              # ablation: false -> no classification loss and no conditioning token
+  cond_token: true            # ablation: false -> aux head only supervises the encoder
+  cond_hard: false            # true -> conditioning token = 0/1 vector of predicted findings (per-label thresholds tuned on val)
+  cond_gt_prob: 0.0           # with cond_hard: probability of feeding the TRUE labels instead of the predicted ones while training
+
+# ---- baseline: ResNet-style CNN + LSTM with soft attention (Show, Attend and Tell) ----
+cnn_lstm:
+  widths: [32, 64, 128, 256]
+  blocks: [2, 2, 2, 2]
+  dim: 256
+  embed_dim: 256
+  hidden: 512
+  attn_dim: 256
+  dropout: 0.3
+  aux_head: false             # classic baseline has no auxiliary head; set true for a like-for-like comparison
+
+train:
+  epochs: 40
+  lr: 3.0e-4
+  weight_decay: 0.05
+  warmup_epochs: 2
+  grad_clip: 1.0
+  lambda_cls: 0.5             # L = L_text + lambda * L_cls
+  pos_weight_cap: 10.0
+  amp: true
+  patience: 15                # early stopping on validation CIDEr (epochs)
+  token_dropout: 0.3          # fraction of decoder input words replaced by UNK while training
+
+# ---- masked-autoencoder pre-training of the ViT (unlabeled train images only) ----
+mae:
+  epochs: 100
+  batch_size: 64
+  lr: 5.0e-4
+  weight_decay: 0.05
+  warmup_epochs: 5
+  mask_ratio: 0.75
+  decoder_dim: 192
+  decoder_depth: 2
+  decoder_heads: 4
+
+decode:
+  beam: 3
+  length_penalty: 0.8
+  no_repeat_ngram: 4
+
+eval:
+  labeler: learned            # learned (TF-IDF + logistic regression) | rules (negation-aware lexicon)
+
+paths:
+  runs: runs

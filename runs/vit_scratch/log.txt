@@ -1,0 +1,21 @@
+[      0s] run=vit_scratch model=vit device=cuda params=18.37M train/val studies=2677/383 vocab=1046
+[     29s] epoch=1 | train_text=5.4593 | train_cls=1.0248 | lr=0.0002 | val_nll=4.2071 | val_cls=1.0070 | val_auroc=0.5324 | val_bleu4=0.0519 | val_rougeL=0.2550 | val_cider=0.0435 | 28s
+[     53s] epoch=2 | train_text=3.8131 | train_cls=1.0059 | lr=0.0003 | val_nll=2.9568 | val_cls=1.0011 | val_auroc=0.5324 | val_bleu4=0.1168 | val_rougeL=0.3720 | val_cider=0.2340 | 25s
+[     83s] epoch=3 | train_text=3.1473 | train_cls=1.0042 | lr=0.0003 | val_nll=2.4878 | val_cls=0.9750 | val_auroc=0.5712 | val_bleu4=0.0901 | val_rougeL=0.3539 | val_cider=0.3473 | 29s
+[    125s] epoch=4 | train_text=2.8280 | train_cls=0.9943 | lr=0.0003 | val_nll=2.2468 | val_cls=0.9687 | val_auroc=0.5638 | val_bleu4=0.0902 | val_rougeL=0.3487 | val_cider=0.3227 | 42s
+[    164s] epoch=5 | train_text=2.6288 | train_cls=0.9914 | lr=0.0003 | val_nll=2.1069 | val_cls=0.9787 | val_auroc=0.5375 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 39s
+[    190s] epoch=6 | train_text=2.4904 | train_cls=0.9875 | lr=0.0003 | val_nll=2.0103 | val_cls=0.9635 | val_auroc=0.6009 | val_bleu4=0.1214 | val_rougeL=0.3455 | val_cider=0.2082 | 25s
+[    222s] epoch=7 | train_text=2.3911 | train_cls=0.9875 | lr=0.0003 | val_nll=1.9251 | val_cls=0.9725 | val_auroc=0.5725 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 32s
+[    257s] epoch=8 | train_text=2.2887 | train_cls=0.9952 | lr=0.0003 | val_nll=1.8647 | val_cls=0.9725 | val_auroc=0.6060 | val_bleu4=0.1214 | val_rougeL=0.3455 | val_cider=0.2082 | 35s
+[    300s] epoch=9 | train_text=2.2159 | train_cls=0.9821 | lr=0.0003 | val_nll=1.8176 | val_cls=0.9838 | val_auroc=0.5689 | val_bleu4=0.1244 | val_rougeL=0.3632 | val_cider=0.2320 | 43s
+[    327s] epoch=10 | train_text=2.1538 | train_cls=0.9789 | lr=0.0003 | val_nll=1.7839 | val_cls=0.9575 | val_auroc=0.6031 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 26s
+[    367s] epoch=11 | train_text=2.0872 | train_cls=0.9808 | lr=0.0003 | val_nll=1.7486 | val_cls=0.9658 | val_auroc=0.5819 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 40s
+[    394s] epoch=12 | train_text=2.0418 | train_cls=0.9766 | lr=0.0003 | val_nll=1.7247 | val_cls=0.9593 | val_auroc=0.5987 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 27s
+[    420s] epoch=13 | train_text=1.9775 | train_cls=0.9806 | lr=0.0002 | val_nll=1.6918 | val_cls=0.9472 | val_auroc=0.5989 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 25s
+[    434s] epoch=14 | train_text=1.9451 | train_cls=0.9792 | lr=0.0002 | val_nll=1.6771 | val_cls=0.9682 | val_auroc=0.5559 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 14s
+[    448s] epoch=15 | train_text=1.9014 | train_cls=0.9830 | lr=0.0002 | val_nll=1.6602 | val_cls=0.9573 | val_auroc=0.5598 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 13s
+[    462s] epoch=16 | train_text=1.8635 | train_cls=0.9803 | lr=0.0002 | val_nll=1.6493 | val_cls=0.9606 | val_auroc=0.5452 | val_bleu4=0.0957 | val_rougeL=0.3553 | val_cider=0.1697 | 14s
+[    476s] epoch=17 | train_text=1.8204 | train_cls=0.9760 | lr=0.0002 | val_nll=1.6380 | val_cls=0.9649 | val_auroc=0.5609 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 14s
+[    490s] epoch=18 | train_text=1.7951 | train_cls=0.9675 | lr=0.0002 | val_nll=1.6297 | val_cls=0.9473 | val_auroc=0.5901 | val_bleu4=0.1214 | val_rougeL=0.3454 | val_cider=0.2081 | 14s
+[    490s] early stopping (no val CIDEr improvement for 15 epochs)
+[    490s] done. best val CIDEr = 0.3473  -> runs/vit_scratch/best.pt

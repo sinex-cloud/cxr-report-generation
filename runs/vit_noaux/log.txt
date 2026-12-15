@@ -1,0 +1,43 @@
+[      0s] run=vit_noaux model=vit device=cuda params=18.35M train/val studies=2677/383 vocab=1046
+[      0s] loaded MAE encoder from runs/mae/encoder.pt (missing=0, unexpected=0)
+[     22s] epoch=1 | train_text=5.4469 | train_cls=0.0000 | lr=0.0002 | val_nll=4.0513 | val_cls=0.0000 | val_bleu4=0.0605 | val_rougeL=0.3234 | val_cider=0.0682 | 22s
+[     37s] epoch=2 | train_text=3.7231 | train_cls=0.0000 | lr=0.0003 | val_nll=2.8879 | val_cls=0.0000 | val_bleu4=0.1494 | val_rougeL=0.3805 | val_cider=0.2891 | 15s
+[     51s] epoch=3 | train_text=3.1009 | train_cls=0.0000 | lr=0.0003 | val_nll=2.4381 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 13s
+[     64s] epoch=4 | train_text=2.8046 | train_cls=0.0000 | lr=0.0003 | val_nll=2.2164 | val_cls=0.0000 | val_bleu4=0.0825 | val_rougeL=0.3495 | val_cider=0.3457 | 13s
+[     78s] epoch=5 | train_text=2.6088 | train_cls=0.0000 | lr=0.0003 | val_nll=2.0756 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 13s
+[     91s] epoch=6 | train_text=2.4703 | train_cls=0.0000 | lr=0.0003 | val_nll=1.9951 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 13s
+[    105s] epoch=7 | train_text=2.3632 | train_cls=0.0000 | lr=0.0003 | val_nll=1.9207 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 13s
+[    133s] epoch=8 | train_text=2.2651 | train_cls=0.0000 | lr=0.0003 | val_nll=1.8564 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 28s
+[    155s] epoch=9 | train_text=2.1930 | train_cls=0.0000 | lr=0.0003 | val_nll=1.8042 | val_cls=0.0000 | val_bleu4=0.1143 | val_rougeL=0.3517 | val_cider=0.1945 | 22s
+[    172s] epoch=10 | train_text=2.1346 | train_cls=0.0000 | lr=0.0003 | val_nll=1.7792 | val_cls=0.0000 | val_bleu4=0.0907 | val_rougeL=0.3444 | val_cider=0.2938 | 17s
+[    186s] epoch=11 | train_text=2.0654 | train_cls=0.0000 | lr=0.0003 | val_nll=1.7441 | val_cls=0.0000 | val_bleu4=0.0838 | val_rougeL=0.3496 | val_cider=0.3466 | 14s
+[    199s] epoch=12 | train_text=2.0088 | train_cls=0.0000 | lr=0.0003 | val_nll=1.7165 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 13s
+[    213s] epoch=13 | train_text=1.9655 | train_cls=0.0000 | lr=0.0002 | val_nll=1.6866 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 13s
+[    234s] epoch=14 | train_text=1.9236 | train_cls=0.0000 | lr=0.0002 | val_nll=1.6773 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 21s
+[    248s] epoch=15 | train_text=1.8776 | train_cls=0.0000 | lr=0.0002 | val_nll=1.6638 | val_cls=0.0000 | val_bleu4=0.0906 | val_rougeL=0.3493 | val_cider=0.2028 | 14s
+[    261s] epoch=16 | train_text=1.8455 | train_cls=0.0000 | lr=0.0002 | val_nll=1.6484 | val_cls=0.0000 | val_bleu4=0.0824 | val_rougeL=0.3495 | val_cider=0.3456 | 13s
+[    277s] epoch=17 | train_text=1.8024 | train_cls=0.0000 | lr=0.0002 | val_nll=1.6339 | val_cls=0.0000 | val_bleu4=0.1147 | val_rougeL=0.3215 | val_cider=0.1406 | 16s
+[    292s] epoch=18 | train_text=1.7642 | train_cls=0.0000 | lr=0.0002 | val_nll=1.6293 | val_cls=0.0000 | val_bleu4=0.1117 | val_rougeL=0.3386 | val_cider=0.1936 | 15s
+[    305s] epoch=19 | train_text=1.7246 | train_cls=0.0000 | lr=0.0002 | val_nll=1.6117 | val_cls=0.0000 | val_bleu4=0.0830 | val_rougeL=0.3497 | val_cider=0.3443 | 14s
+[    321s] epoch=20 | train_text=1.7025 | train_cls=0.0000 | lr=0.0002 | val_nll=1.6146 | val_cls=0.0000 | val_bleu4=0.1257 | val_rougeL=0.3432 | val_cider=0.2207 | 16s
+[    335s] epoch=21 | train_text=1.6732 | train_cls=0.0000 | lr=0.0002 | val_nll=1.5993 | val_cls=0.0000 | val_bleu4=0.0825 | val_rougeL=0.3495 | val_cider=0.3455 | 13s
+[    348s] epoch=22 | train_text=1.6382 | train_cls=0.0000 | lr=0.0001 | val_nll=1.6045 | val_cls=0.0000 | val_bleu4=0.0830 | val_rougeL=0.3497 | val_cider=0.3468 | 14s
+[    363s] epoch=23 | train_text=1.6126 | train_cls=0.0000 | lr=0.0001 | val_nll=1.6045 | val_cls=0.0000 | val_bleu4=0.0866 | val_rougeL=0.3509 | val_cider=0.3457 | 14s
+[    377s] epoch=24 | train_text=1.5959 | train_cls=0.0000 | lr=0.0001 | val_nll=1.5926 | val_cls=0.0000 | val_bleu4=0.0854 | val_rougeL=0.3485 | val_cider=0.3519 | 14s
+[    391s] epoch=25 | train_text=1.5555 | train_cls=0.0000 | lr=0.0001 | val_nll=1.5929 | val_cls=0.0000 | val_bleu4=0.0839 | val_rougeL=0.3492 | val_cider=0.3451 | 14s
+[    405s] epoch=26 | train_text=1.5430 | train_cls=0.0000 | lr=0.0001 | val_nll=1.5849 | val_cls=0.0000 | val_bleu4=0.0837 | val_rougeL=0.3501 | val_cider=0.3455 | 14s
+[    419s] epoch=27 | train_text=1.5145 | train_cls=0.0000 | lr=0.0001 | val_nll=1.5796 | val_cls=0.0000 | val_bleu4=0.0820 | val_rougeL=0.3492 | val_cider=0.3431 | 13s
+[    433s] epoch=28 | train_text=1.4990 | train_cls=0.0000 | lr=0.0001 | val_nll=1.5824 | val_cls=0.0000 | val_bleu4=0.0877 | val_rougeL=0.3508 | val_cider=0.3526 | 14s
+[    448s] epoch=29 | train_text=1.4837 | train_cls=0.0000 | lr=0.0001 | val_nll=1.5817 | val_cls=0.0000 | val_bleu4=0.0891 | val_rougeL=0.3514 | val_cider=0.3530 | 15s
+[    463s] epoch=30 | train_text=1.4716 | train_cls=0.0000 | lr=0.0001 | val_nll=1.5815 | val_cls=0.0000 | val_bleu4=0.0856 | val_rougeL=0.3500 | val_cider=0.3458 | 14s
+[    478s] epoch=31 | train_text=1.4596 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5823 | val_cls=0.0000 | val_bleu4=0.0983 | val_rougeL=0.3379 | val_cider=0.1961 | 15s
+[    493s] epoch=32 | train_text=1.4499 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5796 | val_cls=0.0000 | val_bleu4=0.0844 | val_rougeL=0.3502 | val_cider=0.3469 | 14s
+[    507s] epoch=33 | train_text=1.4211 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5796 | val_cls=0.0000 | val_bleu4=0.0831 | val_rougeL=0.3491 | val_cider=0.3465 | 15s
+[    522s] epoch=34 | train_text=1.4084 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5807 | val_cls=0.0000 | val_bleu4=0.0838 | val_rougeL=0.3494 | val_cider=0.3488 | 14s
+[    537s] epoch=35 | train_text=1.4147 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5781 | val_cls=0.0000 | val_bleu4=0.0847 | val_rougeL=0.3502 | val_cider=0.3474 | 15s
+[    552s] epoch=36 | train_text=1.4106 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5764 | val_cls=0.0000 | val_bleu4=0.0853 | val_rougeL=0.3497 | val_cider=0.3476 | 15s
+[    567s] epoch=37 | train_text=1.4037 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5773 | val_cls=0.0000 | val_bleu4=0.0851 | val_rougeL=0.3494 | val_cider=0.3457 | 15s
+[    583s] epoch=38 | train_text=1.3978 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5772 | val_cls=0.0000 | val_bleu4=0.0857 | val_rougeL=0.3494 | val_cider=0.3473 | 15s
+[    598s] epoch=39 | train_text=1.3886 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5776 | val_cls=0.0000 | val_bleu4=0.0859 | val_rougeL=0.3498 | val_cider=0.3476 | 15s
+[    614s] epoch=40 | train_text=1.3870 | train_cls=0.0000 | lr=0.0000 | val_nll=1.5773 | val_cls=0.0000 | val_bleu4=0.0850 | val_rougeL=0.3492 | val_cider=0.3456 | 15s
+[    614s] done. best val CIDEr = 0.3530  -> runs/vit_noaux/best.pt

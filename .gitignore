@@ -1,0 +1,24 @@
+# --- data (CC BY-NC-ND: do not redistribute processed images) ---
+*.npy
+*.npz
+work/
+data/
+# --- training outputs ---
+checkpoints/*
+!checkpoints/.gitkeep
+# runs/ keeps small text outputs (results.json, history.csv, config.yaml); weights are ignored via *.pt
+*.pt
+*.pth
+# --- python / notebooks ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+# --- misc ---
+.DS_Store
+wandb/
+*.log
+app/examples/
+app/examples_lateral/
+runs_old_fused/
