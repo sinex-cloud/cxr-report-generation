@@ -23,7 +23,7 @@ Team: Nadia Ben Njima, Rahma Sbei, Mariem Lahmer, Ahmed Brini
 
 ## Setup (Linux, Python 3.13, NVIDIA GPU optional)
 ```bash
-git clone <repository-url> && cd cxr-report-generation
+git clone https://github.com/sinex-cloud/cxr-report-generation.git && cd cxr-report-generation
 python3.13 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 pytest -q                                   # sanity check, no data needed
